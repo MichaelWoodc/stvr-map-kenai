@@ -1,0 +1,1 @@
+https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_ACS2025/MapServer/82/query?where=STATE%3D%2702%27+AND+BASENAME%3D%27Kenai+Peninsula%27&outFields=NAME%2CGEOID&outSR=4326&f=geojson
